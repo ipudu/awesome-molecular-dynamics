@@ -74,9 +74,13 @@
 * [MDTraj](http://mdtraj.org/) - A python library that allows users to manipulate molecular dynamics (MD) trajectories.
 * [PyTraj](https://amber-md.github.io/pytraj/) - A Python front-end of [CppTraj](https://github.com/Amber-MD/cpptraj).
 * [d-SEAMS](https://dseams.info) - Graph network based C++ and Lua based nucleation trajectory analysis software.
+* [AMDAT](https://dssimmons-codes.github.io/AMDAT/) - High-performance C++ toolkit for analyzing dynamics of MD trajectories for amorphous/glassy/polymer materials. [:octocat:][amdat-code][:book:][amdat-doc]
 
 [freud-code]: https://github.com/glotzerlab/freud
 [freud-doc]: https://freud.readthedocs.io/
+
+[amdat-code]: https://github.com/dssimmons-codes/AMDAT
+[amdat-doc]: https://dssimmons-codes.github.io/AMDAT/
 
 ## Visualization Tools
 
