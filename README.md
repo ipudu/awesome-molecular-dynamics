@@ -42,6 +42,7 @@
 * [Amber](http://ambermd.org/) - A suite of biomolecular simulation programs. [:book:][amber-doc]
 * [ASE](https://wiki.fysik.dtu.dk/ase/) - The Atomic Simulation Environment (ASE) is a set of tools and Python modules for setting up, manipulating, running, visualizing and analyzing atomistic simulations. [:octocat:][ase-code]
 * [CHARMM](https://www.charmm.org/) - A molecular simulation program with broad application to many-particle systems. [:book:][charmm-doc]
+* [ColabMDA](https://github.com/paulshamrat/ColabMDA) - Resume-safe biomolecular modeling, 24-stage OpenMM molecular dynamics equilibration, hybrid ML/MM, and comparative trajectory analysis across Google Colab and Linux/HPC GPUs. [:octocat:][colabmda-code][:book:][colabmda-doc]
 * [Gromacs](http://www.gromacs.org/) - A molecular dynamics package mainly designed for simulations of proteins, lipids and nucleic acids. [:octocat:][gromacs-code][:book:][gromacs-doc]
 * [HOOMD-Blue](http://glotzerlab.engin.umich.edu/hoomd-blue/) - A general-purpose, python-based, GPU-accelerated molecular dynamics and Monte Carlo simulation framework. [:octocat:][hoomd-code][:book:][hoomd-doc]
 * [ipi](http://ipi-code.org) - i-PI: a universal force engine. [:octocat:][ipi-code]
@@ -53,6 +54,8 @@
 [amber-doc]: http://ambermd.org/doc12/Amber16.pdf
 [ase-code]: https://gitlab.com/ase/ase
 [charmm-doc]: https://www.charmm.org/charmm/documentation/
+[colabmda-code]: https://github.com/paulshamrat/ColabMDA
+[colabmda-doc]: https://paulshamrat.github.io/ColabMDA/
 [gromacs-code]: https://github.com/gromacs/gromacs
 [gromacs-doc]: http://manual.gromacs.org/documentation/
 [hoomd-code]: https://github.com/glotzerlab/hoomd-blue
